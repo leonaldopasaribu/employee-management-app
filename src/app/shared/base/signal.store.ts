@@ -1,7 +1,7 @@
-import { computed, signal, Signal } from '@angular/core';
+import { computed, signal, Signal, WritableSignal } from '@angular/core';
 
 export class SignalsStore<T> {
-  readonly state;
+  readonly state: WritableSignal<T>;
 
   constructor(initialState: T) {
     this.state = signal(initialState);
