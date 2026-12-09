@@ -19,25 +19,25 @@
         <form [formGroup]="signInForm" (ngSubmit)="onSubmit()">
           <div class="mb-6">
             <label
-              for="txt-email"
+              for="txt-username"
               class="text-surface-900 dark:text-surface-0 mb-2 block text-xl font-medium"
             >
-              Email
+              Username
             </label>
             <input
               pInputText
-              id="txt-email"
-              data-testid="email-field"
+              id="txt-username"
+              data-testid="username-field"
               type="text"
-              placeholder="Email address"
+              placeholder="Username"
               class="w-full md:w-120"
-              formControlName="email"
-              [class.ng-invalid]="isFieldInvalid('email')"
-              [class.ng-dirty]="isFieldInvalid('email')"
+              formControlName="username"
+              [class.ng-invalid]="isFieldInvalid('username')"
+              [class.ng-dirty]="isFieldInvalid('username')"
             />
-            @if (isFieldInvalid('email')) {
+            @if (isFieldInvalid('username')) {
               <small class="mt-1 block text-red-500">
-                {{ getFieldError('email') }}
+                {{ getFieldError('username') }}
               </small>
             }
           </div>

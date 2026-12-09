@@ -67,7 +67,6 @@ export class SignIn {
     const field = this.signInForm.get(fieldName);
     if (!field) return '';
     if (field.hasError('required')) return 'This field is required';
-    if (field.hasError('email')) return 'Please enter a valid email';
     if (field.hasError('minlength'))
       return `Minimum length is ${field.errors?.['minlength'].requiredLength}`;
     return '';
