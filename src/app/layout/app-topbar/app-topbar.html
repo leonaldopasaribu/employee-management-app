@@ -40,10 +40,20 @@
 
     <div class="layout-topbar-menu hidden lg:block">
       <div class="layout-topbar-menu-content">
-        <button type="button" class="layout-topbar-action">
+        <button
+          type="button"
+          class="layout-topbar-action"
+          (click)="profileMenu.toggle($event)"
+        >
           <i class="pi pi-user"></i>
           <span>Profile</span>
         </button>
+        <p-menu
+          #profileMenu
+          [model]="items"
+          [popup]="true"
+          appendTo="body"
+        />
       </div>
     </div>
   </div>
