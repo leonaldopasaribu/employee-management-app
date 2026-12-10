@@ -1,15 +1,11 @@
 import { describe, it, expect, beforeEach } from 'vitest';
-import { TestBed } from '@angular/core/testing';
 import { CurrencyIdrPipe } from './currency-idr.pipe';
 
 describe('CurrencyIdrPipe', () => {
   let pipe: CurrencyIdrPipe;
 
   beforeEach(() => {
-    TestBed.configureTestingModule({
-      providers: [CurrencyIdrPipe],
-    });
-    pipe = TestBed.inject(CurrencyIdrPipe);
+    pipe = new CurrencyIdrPipe();
   });
 
   it('should create an instance when pipe is initialized', () => {
